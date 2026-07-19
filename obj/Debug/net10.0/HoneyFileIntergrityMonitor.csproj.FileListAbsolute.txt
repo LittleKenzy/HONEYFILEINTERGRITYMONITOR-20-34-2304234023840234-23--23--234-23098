@@ -1,0 +1,14 @@
+C:\Users\lKomputer\Documents\BILAL\XI_RPL\VIDEO\HoneyFileIntergrityMonitor\HoneyFileIntergrityMonitor\bin\Debug\net10.0\HoneyFileIntergrityMonitor.exe
+C:\Users\lKomputer\Documents\BILAL\XI_RPL\VIDEO\HoneyFileIntergrityMonitor\HoneyFileIntergrityMonitor\bin\Debug\net10.0\HoneyFileIntergrityMonitor.deps.json
+C:\Users\lKomputer\Documents\BILAL\XI_RPL\VIDEO\HoneyFileIntergrityMonitor\HoneyFileIntergrityMonitor\bin\Debug\net10.0\HoneyFileIntergrityMonitor.runtimeconfig.json
+C:\Users\lKomputer\Documents\BILAL\XI_RPL\VIDEO\HoneyFileIntergrityMonitor\HoneyFileIntergrityMonitor\bin\Debug\net10.0\HoneyFileIntergrityMonitor.dll
+C:\Users\lKomputer\Documents\BILAL\XI_RPL\VIDEO\HoneyFileIntergrityMonitor\HoneyFileIntergrityMonitor\bin\Debug\net10.0\HoneyFileIntergrityMonitor.pdb
+C:\Users\lKomputer\Documents\BILAL\XI_RPL\VIDEO\HoneyFileIntergrityMonitor\HoneyFileIntergrityMonitor\obj\Debug\net10.0\HoneyFileIntergrityMonitor.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lKomputer\Documents\BILAL\XI_RPL\VIDEO\HoneyFileIntergrityMonitor\HoneyFileIntergrityMonitor\obj\Debug\net10.0\HoneyFileIntergrityMonitor.AssemblyInfoInputs.cache
+C:\Users\lKomputer\Documents\BILAL\XI_RPL\VIDEO\HoneyFileIntergrityMonitor\HoneyFileIntergrityMonitor\obj\Debug\net10.0\HoneyFileIntergrityMonitor.AssemblyInfo.cs
+C:\Users\lKomputer\Documents\BILAL\XI_RPL\VIDEO\HoneyFileIntergrityMonitor\HoneyFileIntergrityMonitor\obj\Debug\net10.0\HoneyFileIntergrityMonitor.csproj.CoreCompileInputs.cache
+C:\Users\lKomputer\Documents\BILAL\XI_RPL\VIDEO\HoneyFileIntergrityMonitor\HoneyFileIntergrityMonitor\obj\Debug\net10.0\HoneyFileIntergrityMonitor.dll
+C:\Users\lKomputer\Documents\BILAL\XI_RPL\VIDEO\HoneyFileIntergrityMonitor\HoneyFileIntergrityMonitor\obj\Debug\net10.0\refint\HoneyFileIntergrityMonitor.dll
+C:\Users\lKomputer\Documents\BILAL\XI_RPL\VIDEO\HoneyFileIntergrityMonitor\HoneyFileIntergrityMonitor\obj\Debug\net10.0\HoneyFileIntergrityMonitor.pdb
+C:\Users\lKomputer\Documents\BILAL\XI_RPL\VIDEO\HoneyFileIntergrityMonitor\HoneyFileIntergrityMonitor\obj\Debug\net10.0\HoneyFileIntergrityMonitor.genruntimeconfig.cache
+C:\Users\lKomputer\Documents\BILAL\XI_RPL\VIDEO\HoneyFileIntergrityMonitor\HoneyFileIntergrityMonitor\obj\Debug\net10.0\ref\HoneyFileIntergrityMonitor.dll
